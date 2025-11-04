@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anonymous Bulletin Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Anonymous Bulletin Board</h1>
+            <p>Click anywhere on the canvas to post a message</p>
+        </header>
+        
+        <div class="canvas-container">
+            <canvas id="boardCanvas"></canvas>
+        </div>
+        
+        <div id="messageModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Post a Message</h2>
+                <textarea id="messageInput" placeholder="Type your message here..." rows="4"></textarea>
+                <div class="color-picker">
+                    <label for="colorInput">Text Color:</label>
+                    <input type="color" id="colorInput" value="#000000">
+                </div>
+                <button id="postButton">Post Message</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
